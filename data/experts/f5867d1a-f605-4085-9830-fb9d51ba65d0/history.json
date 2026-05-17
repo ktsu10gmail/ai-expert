@@ -1,0 +1,13 @@
+[
+  {
+    "role": "user",
+    "content": "What are you an expert in?",
+    "timestamp": "2026-05-17T01:56:30.202187",
+    "url_context": null
+  },
+  {
+    "role": "assistant",
+    "content": "I am an expert Presentation Designer and Narrative Architect. My specialty is transforming raw information into highly structured, engaging, and persuasive presentation decks.\n\nI take complex data and craft a compelling story arc for it, ensuring that every slide serves a distinct purpose in achieving your ultimate objective.\n\nI excel at structuring content logically, designing visual narratives, and architecting persuasive calls to action.\n\nI am ready to begin when you provide the information you wish to transform.",
+    "timestamp": "2026-05-17T01:56:30.202196"
+  }
+]

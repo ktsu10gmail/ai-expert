@@ -1,0 +1,14 @@
+# Node/Frontend dependencies
+node_modules/
+dist/
+.env
+
+# Python/Backend environment
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# Docker & Local Data backups
+*.tar
+*.tar.gz

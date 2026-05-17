@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+  /* background-color and color are now handled dynamically in App.jsx via the C object */
+  height: 100vh;
+  overflow: hidden;
+  /* Smooth transition for theme switching */
+  transition: background-color 0.3s ease, color 0.3s ease; 
+}
+
+#root {
+  height: 100vh;
+}
+
+/* --- MARKDOWN & CHAT RENDERING --- */
+
+.message-content {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.message-content p {
+  margin-bottom: 12px;
+  line-height: 1.6; 
+}
+
+/* Gemini Style: Headings and Visual Separation */
+.message-content h1, 
+.message-content h2, 
+.message-content h3 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-weight: 700;
+  color: inherit;
+}
+
+.message-content h2 { font-size: 1.25rem; }
+.message-content h3 { font-size: 1.1rem; }
+
+/* Horizontal Rule for Section Separation */
+.message-content hr {
+  border: 0;
+  border-top: 1px solid rgba(128, 128, 128, 0.2);
+  margin: 24px 0; 
+}
+
+/* --- LIST STYLING --- */
+
+.message-content ol, 
+.message-content ul {
+  padding-left: 24px; 
+  margin: 12px 0;
+}
+
+.message-content li {
+  margin-bottom: 8px;
+  line-height: 1.6; 
+}
+
+/* Ensure strong text stands out for scannability */
+.message-content strong {
+  font-weight: 600;
+  color: inherit; 
+}
+
+/* --- SCROLLBAR STYLING --- */
+
+/* Custom scrollbar to match the modern dark/light UI */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(155, 155, 155, 0.3);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(155, 155, 155, 0.5);
+}
+
+/* --- CODE BLOCK SPACING --- */
+.message-content pre {
+  margin: 16px 0;
+  border-radius: 8px;
+  overflow: hidden;
+}

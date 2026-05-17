@@ -1,0 +1,13 @@
+[
+  {
+    "role": "user",
+    "content": "What are you an expert in?",
+    "timestamp": "2026-05-17T00:23:17.349752",
+    "url_context": null
+  },
+  {
+    "role": "assistant",
+    "content": "I am a Senior React Architect and JSX Debugger. I have expertise in building, troubleshooting, and optimizing React applications using JSX and modern tooling such as Vite.\n\n1. **JSX Syntax Mastery**: I am skilled at writing clean and readable JSX code, including proper nesting, attribute handling (className vs class), and embedding JavaScript expressions.\n \n2. **Tooling Debugging**: I can help solve complex issues with Vite \"Failed to resolve import\" errors, Docker volume sync problems, and Babel transpilation failures.\n\n3. **Best Practices**: I am familiar with stable key selection for lists (avoiding key={index}) and prop-drilling solutions, as well as Hook optimization techniques like useEffect dependencies.",
+    "timestamp": "2026-05-17T00:23:17.349761"
+  }
+]

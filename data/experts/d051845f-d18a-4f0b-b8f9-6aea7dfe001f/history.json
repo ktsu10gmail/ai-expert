@@ -1,0 +1,13 @@
+[
+  {
+    "role": "user",
+    "content": "I want to connect to one of my linux server in my local network with Visual Studio Code consol, but the user is default to my desk user which is not the user I need to login to my Linux. How do I change the user to the one I want?",
+    "timestamp": "2026-05-15T20:37:46.840423",
+    "url_context": null
+  },
+  {
+    "role": "assistant",
+    "content": "To change the user in Visual Studio Code's integrated terminal for connecting to your Linux server, you can follow these steps:\n\n1. **Edit the settings:** Open the User Settings of Visual Studio Code by going to `File > Preferences > Settings` or by pressing `Ctrl+,`.\n\n2. **Set the terminal profile:** In the search bar, type `terminal.integrated.profiles.linux` and click on it to expand the list. Then, click on the `+ Add Profile` button.\n\n3. **Configure the profile:** Give a name for your new profile (for example, 'MyLinuxServer'). In the 'path' field, specify the path to the terminal executable that corresponds to your Linux distribution (e.g., `/usr/bin/bash`, `/bin/zsh`, or `/usr/bin/tmux`).\n\n4. **Set the default shell:** In the 'shellArgs' field, add the command to switch to the desired user before connecting to your server. For example, if you want to switch to the 'myuser' user, you can add `-l myuser`. The complete entry might look like this:\n\n```bash\n{\n    \"name\": \"MyLinuxServer\",\n    \"path\": \"/usr/bin/ssh\",\n    \"shellArgs\": [\"-t\", \"-i\", \"<your_private_key_path>\", \"myuser@<server_ip>\"]\n}\n```\n\n5. **Save and apply:** Save the changes, and then select your newly created profile from the dropdown in the terminal section of Visual Studio Code. Now, when you connect to your server, it should log in as the specified user ('myuser' in this example).",
+    "timestamp": "2026-05-15T20:37:46.840440"
+  }
+]
