@@ -1,6 +1,13 @@
 # Node/Frontend dependencies
 node_modules/
+venv/
+__pycache__/
 dist/
+build/
+*.db
+*.sqlite
+*.log
+data/experts/*/history.json
 .env
 
 # Python/Backend environment
